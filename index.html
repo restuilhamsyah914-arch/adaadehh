@@ -1,0 +1,1190 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>For Paijaa 💗</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700;800&family=Pacifico&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --pink: #ff79ad;
+    --pink-dark: #d94e89;
+    --pink-light: #ffe3ef;
+    --bg: #fff4f8;
+    --card: #ffffff;
+    --text: #914b6d;
+    --shadow: 0 10px 35px rgba(222,111,157,.13);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Quicksand', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    transition: .3s;
+    min-height: 100vh;
+}
+
+body.dark {
+    --bg: #251a26;
+    --card: #382638;
+    --text: #ffd6e8;
+    --pink-light: #503349;
+    --shadow: 0 10px 35px #0003;
+}
+
+button {
+    font-family: inherit;
+    border: none;
+    cursor: pointer;
+}
+
+button:focus-visible {
+    outline: 3px solid var(--pink-dark);
+    outline-offset: 3px;
+}
+
+/* INTRO */
+
+#intro {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    background: linear-gradient(145deg,#ffd2e3,#fff0f6,#ffb9d4);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    transition: .7s;
+}
+
+.intro-card {
+    max-width: 420px;
+}
+
+.bear {
+    font-size: 90px;
+    animation: bounce 2s infinite;
+}
+
+.script {
+    font-family: 'Pacifico', cursive;
+}
+
+.intro-card h1 {
+    color: var(--pink-dark);
+    font-size: 36px;
+    margin: 15px 0;
+}
+
+.intro-card p {
+    line-height: 1.8;
+    color: #a44c77;
+    margin-bottom: 25px;
+}
+
+/* HEADER */
+
+header {
+    background: var(--card);
+    padding: 16px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: var(--shadow);
+}
+
+.logo {
+    font-family: 'Pacifico', cursive;
+    color: var(--pink-dark);
+    font-size: 23px;
+}
+
+.header-actions {
+    display: flex;
+    gap: 9px;
+}
+
+.icon-btn {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: var(--pink-light);
+    color: var(--pink-dark);
+    font-size: 17px;
+}
+
+/* NAVIGATION */
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 15px;
+    background: var(--card);
+}
+
+nav button {
+    background: transparent;
+    color: var(--text);
+    padding: 10px 14px;
+    border-radius: 20px;
+    font-weight: 700;
+}
+
+nav button.active,
+nav button:hover {
+    background: var(--pink);
+    color: white;
+}
+
+/* GENERAL */
+
+main {
+    max-width: 1050px;
+    margin: auto;
+    padding: 20px;
+}
+
+.page {
+    display: none;
+    min-height: 70vh;
+    animation: appear .5s;
+}
+
+.page.active {
+    display: block;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.card {
+    background: var(--card);
+    padding: 30px;
+    border-radius: 25px;
+    box-shadow: var(--shadow);
+    margin-bottom: 22px;
+}
+
+.center {
+    text-align: center;
+}
+
+.primary {
+    background: var(--pink);
+    color: white;
+    padding: 13px 23px;
+    border-radius: 30px;
+    font-weight: 800;
+    box-shadow: 0 5px 15px #ff79ad55;
+    transition: .3s;
+}
+
+.primary:hover {
+    transform: translateY(-3px);
+}
+
+.script-title {
+    font-family: 'Pacifico', cursive;
+    color: var(--pink-dark);
+    font-size: 27px;
+    margin-bottom: 15px;
+}
+
+p {
+    line-height: 1.8;
+    margin: 10px 0;
+}
+
+/* HOME */
+
+.hero {
+    text-align: center;
+    padding: 55px 15px;
+    background: linear-gradient(145deg,#ffe0ed,#fff8fb);
+    border-radius: 30px;
+    margin: 15px 0 25px;
+}
+
+body.dark .hero {
+    background: linear-gradient(145deg,#503047,#392638);
+}
+
+.hero-emoji {
+    font-size: 80px;
+    animation: bounce 2s infinite;
+}
+
+.hero h1 {
+    font-size: clamp(30px,5vw,48px);
+    color: #dc6496;
+    margin: 15px 0;
+}
+
+@keyframes bounce {
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+/* COUNTER */
+
+.counter-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 12px;
+    max-width: 650px;
+    margin: 25px auto;
+}
+
+.counter-item {
+    background: var(--pink-light);
+    border-radius: 18px;
+    padding: 20px 8px;
+}
+
+.counter-item strong {
+    display: block;
+    font-size: 30px;
+    color: var(--pink-dark);
+}
+
+.counter-item span {
+    font-size: 12px;
+    font-weight: 700;
+}
+
+/* MESSAGE */
+
+#loveMessage {
+    min-height: 65px;
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--pink-dark);
+    margin: 20px 0;
+}
+
+/* LETTER */
+
+.envelope {
+    font-size: 100px;
+    cursor: pointer;
+    display: inline-block;
+    transition: .3s;
+}
+
+.envelope:hover {
+    transform: scale(1.1) rotate(-5deg);
+}
+
+.letter {
+    display: none;
+    background: var(--pink-light);
+    padding: 25px;
+    border-radius: 20px;
+    text-align: left;
+    line-height: 2;
+    margin-top: 20px;
+}
+
+.letter.show {
+    display: block;
+    animation: appear .5s;
+}
+
+/* REASONS */
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 15px;
+}
+
+.reason {
+    background: var(--pink-light);
+    border-radius: 18px;
+    padding: 20px;
+    text-align: center;
+}
+
+.reason span {
+    font-size: 30px;
+}
+
+.reason p {
+    font-weight: 700;
+}
+
+/* GALLERY */
+
+.photo-grid {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 15px;
+}
+
+.photo {
+    background: var(--pink-light);
+    padding: 10px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.photo img {
+    width: 100%;
+    aspect-ratio: 1;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.photo p {
+    font-weight: 700;
+    font-size: 13px;
+}
+
+/* TIMELINE */
+
+.timeline {
+    border-left: 3px solid var(--pink);
+    padding-left: 23px;
+    margin: 25px 10px;
+}
+
+.timeline-item {
+    position: relative;
+    margin-bottom: 30px;
+}
+
+.timeline-item::before {
+    content: "💗";
+    position: absolute;
+    left: -34px;
+    background: var(--card);
+}
+
+.timeline-item h3 {
+    color: var(--pink-dark);
+}
+
+/* GIFT */
+
+.gift-box {
+    font-size: 100px;
+    margin: 20px;
+    cursor: pointer;
+    display: inline-block;
+    transition: .3s;
+}
+
+.gift-box:hover {
+    transform: rotate(-12deg) scale(1.1);
+}
+
+#giftMessage {
+    display: none;
+    background: var(--pink-light);
+    border-radius: 20px;
+    padding: 25px;
+    margin-top: 20px;
+    animation: appear .5s;
+}
+
+/* GAME */
+
+.quiz-option {
+    display: block;
+    background: var(--pink-light);
+    color: var(--text);
+    width: 100%;
+    max-width: 420px;
+    margin: 12px auto;
+    padding: 15px;
+    border-radius: 15px;
+    font-weight: 700;
+}
+
+.quiz-option:hover {
+    background: var(--pink);
+    color: white;
+}
+
+#quizResult,
+#meterResult {
+    margin-top: 20px;
+    font-weight: 800;
+    font-size: 18px;
+}
+
+#meterResult {
+    display: none;
+    color: var(--pink-dark);
+    animation: appear .7s ease;
+}
+
+/* TIKTOK MUSIC */
+
+.music-card {
+    text-align: center;
+}
+
+.music-icon {
+    font-size: 45px;
+    margin-bottom: 10px;
+}
+
+.tiktok-frame {
+    width: 100%;
+    max-width: 325px;
+    margin: 20px auto;
+    overflow: hidden;
+    border-radius: 20px;
+    background: var(--pink-light);
+}
+
+.tiktok-frame iframe {
+    width: 100%;
+    height: 578px;
+    border: none;
+    display: block;
+}
+
+.music-note {
+    background: var(--pink-light);
+    padding: 15px;
+    border-radius: 15px;
+    margin-top: 15px;
+}
+
+/* HEARTS */
+
+.heart {
+    position: fixed;
+    bottom: -40px;
+    z-index: 200;
+    pointer-events: none;
+    animation: floatUp linear forwards;
+}
+
+@keyframes floatUp {
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 30px;
+    font-size: 13px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:600px) {
+    header {
+        padding: 12px 15px;
+    }
+
+    .logo {
+        font-size: 19px;
+    }
+
+    nav {
+        gap: 4px;
+        padding: 10px 5px;
+    }
+
+    nav button {
+        font-size: 11px;
+        padding: 9px;
+    }
+
+    main {
+        padding: 12px;
+    }
+
+    .card {
+        padding: 22px 16px;
+    }
+
+    .grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .photo-grid {
+        gap: 9px;
+    }
+
+    .counter-grid {
+        gap: 7px;
+    }
+
+    .counter-item strong {
+        font-size: 23px;
+    }
+
+    .hero {
+        padding: 40px 12px;
+    }
+
+    .tiktok-frame iframe {
+        height: 578px;
+    }
+}
+
+@media(max-width:360px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- MUSIK LATAR: letakkan instrumensempurna.mp3 satu folder dengan index.html -->
+<audio id="backgroundMusic" preload="auto" loop>
+    <source src="instrumensempurna.mp3" type="audio/mpeg">
+    Browser kamu tidak mendukung pemutar audio.
+</audio>
+
+<!-- INTRO -->
+<div id="intro">
+    <div class="intro-card">
+        <div class="bear">🧸💗</div>
+
+        <h1 class="script">Hello, Paijaa!</h1>
+
+        <p>
+            Aku punya sesuatu yang spesial untuk kamu.
+            Sudah siap masuk ke dunia kecil kita? 🌷
+        </p>
+
+        <button class="primary" onclick="enterWebsite()">
+            Open My Little World 💌
+        </button>
+    </div>
+</div>
+
+<!-- HEADER -->
+<header>
+    <div class="logo">For Paijaa ♡</div>
+
+    <div class="header-actions">
+        <button class="icon-btn"
+        onclick="goToMusic()" title="Musik">🎵</button>
+
+        <button class="icon-btn"
+        onclick="toggleDark()" title="Mode malam">🌙</button>
+    </div>
+</header>
+
+<!-- NAVIGATION -->
+<nav>
+    <button class="active" onclick="showPage('home',this)">🏠 Home</button>
+    <button onclick="showPage('letter',this)">💌 Surat</button>
+    <button onclick="showPage('reasons',this)">💕 Reasons</button>
+    <button onclick="showPage('gallery',this)">📸 Gallery</button>
+    <button onclick="showPage('story',this)">📖 Story</button>
+    <button onclick="showPage('gift',this)">🎁 Gift</button>
+    <button onclick="showPage('game',this)">🎮 Game</button>
+</nav>
+
+<main>
+
+<!-- HOME -->
+<section class="page active" id="home">
+
+    <div class="hero">
+        <div class="hero-emoji">🐻💗</div>
+
+        <h1 class="script">Hi, Paijaa!</h1>
+
+        <p>
+            Welcome to our little universe.
+            <br>
+            Sebuah tempat kecil yang dibuat khusus untuk kamu.
+        </p>
+
+        <br>
+
+        <button class="primary" onclick="showPage('letter')">
+            Read My Letter 💌
+        </button>
+    </div>
+
+    <div class="card center">
+        <h2 class="script-title">Our Special Day 🌷</h2>
+
+        <p>
+            Sejak 4 September 2026, ada cerita indah
+            yang menjadi bagian dari perjalanan kita.
+        </p>
+
+        <div class="counter-grid">
+            <div class="counter-item">
+                <strong id="days">0</strong>
+                <span>HARI</span>
+            </div>
+
+            <div class="counter-item">
+                <strong id="hours">0</strong>
+                <span>JAM</span>
+            </div>
+
+            <div class="counter-item">
+                <strong id="minutes">0</strong>
+                <span>MENIT</span>
+            </div>
+        </div>
+
+        <p id="counterStatus">
+            And hopefully, many more memories to come! 💗
+        </p>
+    </div>
+
+    <div class="card center">
+        <h2 class="script-title">A Little Reminder</h2>
+
+        <div id="loveMessage">
+            Kamu berharga, Paijaa. Jangan pernah lupa itu! 💕
+        </div>
+
+        <button class="primary" onclick="randomMessage()">
+            Another Message 💌
+        </button>
+    </div>
+
+    <!-- MUSIC HOME -->
+    <div class="card music-card">
+        <div class="music-icon">🎵💗</div>
+
+        <h2 class="script-title">Our Special Song</h2>
+
+        <p>
+            A little melody for you, Paijaa.
+        </p>
+
+        <div class="music-note">
+            💗 Instrumental Sempurna
+        </div>
+    </div>
+
+</section>
+
+<!-- LETTER -->
+<section class="page" id="letter">
+
+    <div class="card center">
+        <h2 class="script-title">A Letter For You 💌</h2>
+
+        <p>
+            Ada surat kecil yang ingin aku berikan.
+        </p>
+
+        <div class="envelope" onclick="openLetter()">💌</div>
+
+        <p>Tap amplopnya untuk membuka surat!</p>
+
+        <div class="letter" id="letterContent">
+            <h2 class="script-title">Dear Paijaa,</h2>
+
+            Haiii Paijaa! 💗
+
+            <br><br>
+
+            Aku cuma mau bilang terima kasih karena sudah
+            menjadi bagian dari cerita hidupku.
+
+            <br><br>
+
+            Mungkin aku bukan orang yang selalu sempurna,
+            dan mungkin ada banyak hal yang masih perlu
+            aku pelajari.
+
+            <br><br>
+
+            Tapi aku berharap kita bisa terus saling
+            memahami, menghargai, dan mendukung satu sama lain.
+
+            <br><br>
+
+            Jangan lupa bahagia, jangan lupa tersenyum,
+            dan jangan pernah merasa bahwa kamu sendirian.
+
+            <br><br>
+
+            Thank you for being you!
+
+            <br><br>
+
+            <strong>With lots of love, 💗</strong>
+            <br>
+            Someone who cares about you 🌷
+        </div>
+    </div>
+
+</section>
+
+<!-- REASONS -->
+<section class="page" id="reasons">
+
+    <h1 class="script-title center">
+        7 Reasons Why You're Special 💗
+    </h1>
+
+    <div class="grid">
+
+        <div class="reason">
+            <span>🌷</span>
+            <p>Senyummu bisa membuat hari terasa lebih indah.</p>
+        </div>
+
+        <div class="reason">
+            <span>🧸</span>
+            <p>Kamu punya keunikan yang tidak dimiliki orang lain.</p>
+        </div>
+
+        <div class="reason">
+            <span>💗</span>
+            <p>Kamu adalah seseorang yang sangat berarti.</p>
+        </div>
+
+        <div class="reason">
+            <span>✨</span>
+            <p>Kamu punya cara sendiri untuk membuatku bahagia.</p>
+        </div>
+
+        <div class="reason">
+            <span>🦋</span>
+            <p>Kamu selalu punya tempat spesial di ceritaku.</p>
+        </div>
+
+        <div class="reason">
+            <span>🌸</span>
+            <p>Kamu layak mendapatkan banyak hal baik.</p>
+        </div>
+
+        <div class="reason">
+            <span>💞</span>
+            <p>Karena kamu adalah Paijaa, dan itu sudah cukup.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- GALLERY -->
+<section class="page" id="gallery">
+
+    <div class="card center">
+        <h1 class="script-title">Our Little Memories 📸</h1>
+
+        <p>
+            Setiap foto punya cerita.
+            Isi galeri ini dengan kenangan terbaik kita.
+        </p>
+
+        <div class="photo-grid">
+
+            <div class="photo">
+                <img src="images/foto1.webp" alt="Our First Memory">
+                <p>Our First Memory 💗</p>
+            </div>
+
+            <div class="photo">
+                <img src="images/foto2.webp" alt="Forever Memories">
+                <p>Forever Memories 💕</p>
+            </div>
+
+            <div class="photo">
+                <img src="images/foto3.webp" alt="Sweet Moments">
+                <p>Sweet Moments 🌷</p>
+            </div>
+
+            <div class="photo">
+                <img src="images/foto4.webp" alt="Favorite Picture">
+                <p>Favorite Picture 🧸</p>
+            </div>
+
+        </div>
+    </div>
+
+</section>
+
+<!-- STORY -->
+<section class="page" id="story">
+
+    <div class="card">
+
+        <h1 class="script-title center">Our Love Story 📖</h1>
+
+        <p class="center">
+            Sebuah cerita yang dimulai dari satu tanggal spesial.
+        </p>
+
+        <div class="timeline">
+
+            <div class="timeline-item">
+                <h3>04 September 2026 💗</h3>
+                <p>Hari spesial kita dimulai. Awal dari perjalanan baru.</p>
+            </div>
+
+            <div class="timeline-item">
+                <h3>Our Little Moments 🌷</h3>
+                <p>Hari-hari yang dipenuhi cerita, tawa, dan kenangan.</p>
+            </div>
+
+            <div class="timeline-item">
+                <h3>Today ✨</h3>
+                <p>Masih terus belajar menjadi lebih baik bersama.</p>
+            </div>
+
+            <div class="timeline-item">
+                <h3>Our Future 🦋</h3>
+                <p>Semoga masih banyak cerita indah yang menunggu.</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- GIFT -->
+<section class="page" id="gift">
+
+    <div class="card center">
+
+        <h1 class="script-title">A Special Gift 🎁</h1>
+
+        <p>Paijaa, ada hadiah rahasia buat kamu!</p>
+
+        <div class="gift-box" onclick="openGift()">🎁</div>
+
+        <p>Tap kotaknya untuk membuka hadiah.</p>
+
+        <div id="giftMessage">
+
+            <div style="font-size:65px">💖🌷🧸</div>
+
+            <h2>Surpriseeee!</h2>
+
+            <p>
+                Hadiah paling spesial bukan sesuatu
+                yang bisa dibungkus dengan pita.
+            </p>
+
+            <p>
+                Tapi harapan agar kamu selalu bahagia,
+                dihargai, dan dikelilingi hal-hal baik.
+            </p>
+
+            <h2>Love You, Paijaa! 💗</h2>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- GAME -->
+<section class="page" id="game">
+
+    <div class="card center">
+
+        <h1 class="script-title">Love Quiz 🎮</h1>
+
+        <p>Jawab pertanyaan kecil ini yaaa!</p>
+
+        <h2 style="margin-top:25px">
+            Siapa perempuan paling spesial di website ini?
+        </h2>
+
+        <button class="quiz-option" onclick="quiz(1)">
+            Paijaa 💗
+        </button>
+
+        <button class="quiz-option" onclick="quiz(2)">
+            Kucing oren 🐈
+        </button>
+
+        <button class="quiz-option" onclick="quiz(3)">
+            Princess lain 👑
+        </button>
+
+        <div id="quizResult"></div>
+
+    </div>
+
+    <div class="card center">
+
+        <h2 class="script-title">How Much Love? 💕</h2>
+
+        <p>Seberapa banyak cinta yang kamu punya?</p>
+
+        <button class="primary" onclick="loveMeter()">
+            Check My Love 💗
+        </button>
+
+        <h2 id="meterResult"></h2>
+
+    </div>
+
+</section>
+
+</main>
+
+<footer>
+    Made with 💗 for Paijaa
+    <br>
+    04.09.2026 — Our Little Love Story
+    <br><br>
+    © Forever in our memories 🌷
+</footer>
+
+<script>
+
+// INTRO
+function enterWebsite() {
+    const intro = document.getElementById("intro");
+    const music = document.getElementById("backgroundMusic");
+
+    // Musik mulai setelah pengunjung menekan tombol pembuka.
+    if (music) {
+        music.volume = 0.7;
+        music.play().catch((error) => {
+            console.warn("Musik belum bisa diputar:", error);
+        });
+    }
+
+    intro.style.opacity = "0";
+
+    setTimeout(() => {
+        intro.style.display = "none";
+    }, 700);
+
+    heartBurst();
+}
+
+// NAVIGATION
+function showPage(id,btn) {
+
+    document.querySelectorAll(".page").forEach(page => {
+        page.classList.remove("active");
+    });
+
+    document.getElementById(id).classList.add("active");
+
+    document.querySelectorAll("nav button").forEach(button => {
+        button.classList.remove("active");
+    });
+
+    if(btn) {
+        btn.classList.add("active");
+    } else {
+        document.querySelectorAll("nav button").forEach(button => {
+            if(button.getAttribute("onclick").includes(id)) {
+                button.classList.add("active");
+            }
+        });
+    }
+
+    window.scrollTo({
+        top:0,
+        behavior:"smooth"
+    });
+}
+
+// MUSIC NAVIGATION
+function goToMusic() {
+    showPage("home");
+    setTimeout(() => {
+        document.querySelector(".music-card").scrollIntoView({
+            behavior:"smooth",
+            block:"center"
+        });
+    },100);
+}
+
+// COUNTER
+const startDate = new Date(2026,8,4);
+
+function updateCounter() {
+
+    const now = new Date();
+
+    const diff = now.getTime()-startDate.getTime();
+
+    const status = document.getElementById("counterStatus");
+
+    if(diff < 0) {
+        const distance = Math.abs(diff);
+
+        const days = Math.floor(distance/86400000);
+        const hours = Math.floor((distance%86400000)/3600000);
+        const minutes = Math.floor((distance%3600000)/60000);
+
+        document.getElementById("days").textContent = days;
+        document.getElementById("hours").textContent = hours;
+        document.getElementById("minutes").textContent = minutes;
+
+        status.textContent = "Countdown menuju hari spesial kita! 💗";
+
+        return;
+    }
+
+    const days = Math.floor(diff/86400000);
+    const hours = Math.floor((diff%86400000)/3600000);
+    const minutes = Math.floor((diff%3600000)/60000);
+
+    document.getElementById("days").textContent = days;
+    document.getElementById("hours").textContent = hours;
+    document.getElementById("minutes").textContent = minutes;
+
+    status.textContent = "And hopefully, many more memories to come! 💗";
+}
+
+updateCounter();
+setInterval(updateCounter,60000);
+
+// LETTER
+function openLetter() {
+    document.getElementById("letterContent").classList.toggle("show");
+    heartBurst();
+}
+
+// GIFT
+function openGift() {
+
+    const gift = document.getElementById("giftMessage");
+
+    gift.style.display =
+        gift.style.display === "block" ? "none" : "block";
+
+    heartBurst();
+}
+
+// QUIZ
+function quiz(answer) {
+
+    const result = document.getElementById("quizResult");
+
+    if(answer === 1) {
+
+        result.innerHTML =
+            "BENARRR!! 🥹💗 Paijaa adalah bintang utama!";
+
+        heartBurst();
+
+    } else {
+
+        result.innerHTML =
+            "WKWKWK salahhh! Coba lagi yaaa 😝💕";
+    }
+}
+
+// LOVE METER
+function loveMeter() {
+    const result = document.getElementById("meterResult");
+
+    // Tampilkan hasil hanya setelah tombol Check My Love ditekan.
+    result.innerHTML = "∞% 💗 INFINITE LOVE! 💗";
+    result.style.display = "block";
+
+    // Putar ulang animasi setiap kali tombol ditekan.
+    result.style.animation = "none";
+    void result.offsetWidth;
+    result.style.animation = "appear .7s ease";
+
+    heartBurst();
+}
+
+// RANDOM MESSAGE
+const messages = [
+    "Paijaa, jangan lupa tersenyum hari ini! 🌷",
+    "Kamu berharga, jangan pernah meragukannya. 💗",
+    "Semoga hari kamu selalu dipenuhi hal baik. 🧸",
+    "Terima kasih sudah menjadi dirimu sendiri. 💕",
+    "You deserve all the happiness in the world! ✨",
+    "Jangan lupa istirahat dan jaga diri yaaa! 🦋"
+];
+
+function randomMessage() {
+
+    const random = Math.floor(Math.random()*messages.length);
+
+    document.getElementById("loveMessage").textContent =
+        messages[random];
+}
+
+// DARK MODE
+function toggleDark() {
+    document.body.classList.toggle("dark");
+}
+
+// HEART ANIMATION
+function createHeart() {
+
+    const heart = document.createElement("div");
+
+    heart.className = "heart";
+
+    const emojis = ["💗","💕","💖","🌸","🩷","🦋"];
+
+    heart.textContent =
+        emojis[Math.floor(Math.random()*emojis.length)];
+
+    heart.style.left = Math.random()*100+"vw";
+
+    heart.style.fontSize =
+        (15+Math.random()*20)+"px";
+
+    heart.style.animationDuration =
+        (5+Math.random()*4)+"s";
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => heart.remove(),9000);
+}
+
+setInterval(createHeart,900);
+
+// HEART BURST
+function heartBurst() {
+
+    for(let i=0;i<20;i++) {
+        setTimeout(createHeart,i*80);
+    }
+}
+
+</script>
+
+</body>
+</html>
